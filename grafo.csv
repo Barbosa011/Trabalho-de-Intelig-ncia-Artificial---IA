@@ -1,0 +1,11 @@
+source,target,weight
+Restaurante,ClienteA,2.0
+Restaurante,ClienteB,4.0
+Restaurante,ClienteC,6.0
+ClienteA,ClienteB,3.0
+ClienteB,ClienteC,2.5
+ClienteC,ClienteD,3.5
+ClienteA,ClienteD,5.0
+ClienteB,ClienteD,2.0
+ClienteD,ClienteE,4.0
+Restaurante,ClienteE,7.0

@@ -1,0 +1,6 @@
+order_id,cliente,lat,lon,prepare_time
+1,ClienteA,-23.600,-46.700,10
+2,ClienteB,-23.605,-46.705,7
+3,ClienteC,-23.610,-46.695,12
+4,ClienteD,-23.615,-46.710,8
+5,ClienteE,-23.620,-46.700,15
